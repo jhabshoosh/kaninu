@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: kaninu-db
+    environment:
+      POSTGRES_USER: kaninu
+      POSTGRES_PASSWORD: kaninu_dev
+      POSTGRES_DB: kaninu
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

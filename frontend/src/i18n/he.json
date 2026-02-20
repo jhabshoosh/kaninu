@@ -1,0 +1,32 @@
+{
+  "app": {
+    "title": "קנינו",
+    "subtitle": "מצאו את הסופר הזול ביותר לרשימת הקניות שלכם"
+  },
+  "grocery": {
+    "placeholder": "הקלידו את רשימת הקניות כאן...\nלדוגמה: חלב, ביצים, 2 ק\"ג עגבניות, לחם",
+    "compare": "השוואת מחירים",
+    "clear": "נקה"
+  },
+  "results": {
+    "title": "השוואת מחירים",
+    "total": "סה\"כ",
+    "delivery": "משלוח",
+    "grandTotal": "סה\"כ כולל משלוח",
+    "itemBreakdown": "פירוט לפי מוצר",
+    "notFound": "לא זמין בחנות זו",
+    "closestMatch": "התאמה קרובה"
+  },
+  "stores": {
+    "shufersal": "שופרסל",
+    "ramiLevy": "רמי לוי",
+    "tivTaam": "טיב טעם",
+    "victory": "ויקטורי"
+  },
+  "common": {
+    "loading": "טוען...",
+    "error": "משהו השתבש",
+    "retry": "נסו שוב",
+    "language": "English"
+  }
+}

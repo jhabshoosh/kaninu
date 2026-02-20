@@ -1,0 +1,32 @@
+{
+  "app": {
+    "title": "Kaninu",
+    "subtitle": "Find the cheapest grocery store for your list"
+  },
+  "grocery": {
+    "placeholder": "Type your grocery list here...\ne.g. milk, eggs, 2kg tomatoes, bread",
+    "compare": "Compare Prices",
+    "clear": "Clear"
+  },
+  "results": {
+    "title": "Price Comparison",
+    "total": "Total",
+    "delivery": "Delivery",
+    "grandTotal": "Grand Total",
+    "itemBreakdown": "Item Breakdown",
+    "notFound": "Not available at this store",
+    "closestMatch": "Closest match"
+  },
+  "stores": {
+    "shufersal": "Shufersal",
+    "ramiLevy": "Rami Levy",
+    "tivTaam": "Tiv Taam",
+    "victory": "Victory"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "language": "עברית"
+  }
+}
